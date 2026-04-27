@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="powerCircle" type="id" />
+    <item name="txtStatus" type="id" />
+    <item name="txtTitle" type="id" />
+    <item name="btnSettings" type="id" />
+    <item name="txtBrightness" type="id" />
+    <item name="txtBrightnessValue" type="id" />
+    <item name="brightnessSeek" type="id" />
+    <item name="cardSOS" type="id" />
+    <item name="cardTimer" type="id" />
+    <item name="bottomNav" type="id" />
+</resources>

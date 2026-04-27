@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">flashlight</string>
+    <string name="screen_back">Back</string>
+    <string name="screen_settings">Settings</string>
+    <string name="screen_light_title">Screen Light</string>
+    <string name="screen_active">Active</string>
+    <string name="screen_active_desc">Screen is serving as light source</string>
+    <string name="screen_color_presets">Color Presets</string>
+    <string name="screen_brightness">Brightness</string>
+    <string name="fg_service_title">Flashlight is active</string>
+    <string name="fg_service_text">Foreground mode is keeping the flashlight available.</string>
+    <string name="fg_service_channel_name">Flashlight background control</string>
+    <string name="fg_service_channel_desc">Shows when flashlight keep-on-lock mode is active.</string>
+</resources>
