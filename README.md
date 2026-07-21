@@ -24,15 +24,6 @@ This app is useful when you want:
 - Optional foreground-service mode for lock-screen torch persistence
 - Real torch-state syncing so the UI reflects hardware state changes
 
-## Screenshots
-
-Add screenshots to your repository and update these paths if needed.
-
-![Home Screen](docs/screenshots/home.png)
-![Settings Screen](docs/screenshots/settings.png)
-![Timer Overlay](docs/screenshots/timer.png)
-
-If screenshots are not added yet, you can remove these lines or create the files later.
 
 ## APK Download
 
